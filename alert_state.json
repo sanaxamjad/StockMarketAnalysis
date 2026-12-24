@@ -1099,7 +1099,8 @@
       "f7873d95c8e7c085ca606e643de7a411ff6d61c1b24f532296498813e03d00f7",
       "d7041fc13b3da857a4eb14d7e6de3d6e6e5a0ce49e936733c5407774fac5b61d",
       "5b1ee5cc80f38dcfb008abdb842d2f2490f81f23c8de9ce3f021b8a9d2ea9960",
-      "989115ce8bf4104e51cfb037e75c4336fccce1dd6f64f9f32a44cbe80eb8bdfd"
+      "989115ce8bf4104e51cfb037e75c4336fccce1dd6f64f9f32a44cbe80eb8bdfd",
+      "391df274f1eec76a45fc50f9dfb72f0627a29e0f577016e5e5df757b6fb07606"
     ],
     "MSFT": [
       "7a07431cdd2616c839fcbd9947256cde91b6aaf429c741562111fba1a995a4ec",
@@ -1583,7 +1584,11 @@
       "a2eb2f0f27a92a9bbd09bec97fbb9088215fc569bef9e8f32ffaa9025fca127d",
       "dc970d634e94c4ec7a941f932b1d309598136b6bbb883e90a7256607e534a7ca",
       "f00e4a14633304c4332e4c496332fd7539ddffacd5661d91f60e342c6f404ffa",
-      "5b33f825d75474fbce3a304275d6221a9653bb3e67c91a6c4b5987ee544bff3c"
+      "5b33f825d75474fbce3a304275d6221a9653bb3e67c91a6c4b5987ee544bff3c",
+      "d8ce3b9eaedf1696e1c6f05f9b1ba99cd8aa2167d4caab166c37c31f28ba0aab",
+      "e1c27e3005a1614060138253c94baa907225b7426ae719354012428d84bbb6e0",
+      "af0b6bef5468890c2c9e0827d17b8d9416bdcb6017fd1a93a9e56e144b78f081",
+      "0d417b1cf2f8bb1e3c7179df8b530960066ff0bf4ebdc0d6584224b32718d1e9"
     ],
     "NVDA": [
       "50bac88976ab42f9f925870fbca2ddcfd412f24e009856af843e26e73106ebe7",
@@ -2421,15 +2426,17 @@
       "8fd5a323c334efe0d7023ca1e7403806faaf4187d900ca2a6615f1a8d2b93a2b",
       "801b10b313a09743ce8502c100830f805e0d64a2be4ed40bc0f79ba4ba390dd8",
       "07f66b4c97a0ab38739b1e442d55e3e50fdd51686f2bbfd8cb4cc94b91861dbd",
-      "c63721ba592ee034e490e7de90e86faadbc5d9e838f1bcd90ce6e06bb00f7917"
+      "c63721ba592ee034e490e7de90e86faadbc5d9e838f1bcd90ce6e06bb00f7917",
+      "1268eada8680d6c8ef2a5b83acbaab3be5d9ce0f3f0d721cb4513f43af325750",
+      "0e26649f0c8fa4eb5f4b29e3db59441f0edbb8b5d6e8e2439226592e359f428d"
     ]
   },
   "signals": {
     "AAPL": "REVIEW RISK",
     "AMD": "RESEARCH ENTRY",
     "CRDO": "REVIEW RISK",
-    "MSFT": "WATCH",
-    "NVDA": "WATCH",
+    "MSFT": "REVIEW RISK",
+    "NVDA": "REVIEW RISK",
     "VOO": "RESEARCH ENTRY"
   }
 }
